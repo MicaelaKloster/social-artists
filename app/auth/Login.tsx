@@ -1,6 +1,7 @@
 import { Pressable, StyleSheet, Text, TextInput, TouchableOpacity, View } from "react-native";
 import { colors, sizes } from "../../utils";
 import { useEffect, useState } from "react";
+import {SafeAreaView} from 'react-native-safe-area-context';
 
 export default function Login() {
     const [email, setEmail] = useState<string | undefined>(undefined);
